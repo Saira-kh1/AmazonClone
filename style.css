@@ -1,0 +1,734 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: Arial;
+    box-sizing : border-box;
+}
+.navbar{
+    height: 60px;
+    background-color: #0f1111;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+}
+.nav-logo{
+    height: 50px;
+    width: 100px;
+}
+.logo{
+    background-image: url(amazon_logo.png);
+    background-size: cover;
+    height: 50px;
+    width: 100px;
+}
+.border{
+    border: 1.5px solid transparent;
+}
+.border:hover{
+    border: 1.5px solid white;
+}
+
+/*box-2*/
+.add-first{
+  color: #cccccc;
+  font-size: 0.85rem;
+  margin-left: 15px;
+}
+.add-sec{
+    font-size: 1rem;
+    margin-left: 3px ;
+}
+.add-icon{
+    display: flex;
+    align-items: center;
+}
+/* box-3 */
+.nav-search{
+   display: flex;
+   justify-content: space-evenly;
+   width: 620px;
+   height: 40px;
+   border-radius: 4px;
+}
+.nav-search:hover{
+    border: 2px solid #febd68;
+}
+.search-select{
+    background-color: #f3f3f3;
+    width: 50px;
+    text-align: center;
+   border-top-left-radius: 4px;
+   border-bottom-left-radius: 4px;
+   border: none;
+
+}
+.search-input{
+    width: 100%;
+    font-size: 1rem;
+    border: none;
+}
+.search-icon{
+    width: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 1.2rem;
+    background-color: #febd68;
+    border-top-right-radius: 4px;
+    border-bottom-right-radius: 4px;
+    color: #0f1111;
+}
+/* box-4 */
+span {
+    font-size: 0.7rem;
+}
+.nav-sec{
+    font-size: 0.85rem;
+    font-weight: 700;
+}
+
+/* box-5 */
+.nav-cart i{
+    font-size: 30px;
+}
+.nav-cart{
+    font-size: 0.85rem;
+    font-weight: 700;
+}
+
+/* panel */
+
+.panel{
+    height: 40px;
+    background-color: #222f3d;
+    display: flex;
+    color: white;
+    align-items: center;
+    justify-content: space-evenly;
+}
+.panel-ops p a{
+    text-decoration: none;
+    color: white;
+}
+.panel-ops p{
+    display: inline;
+    margin-left: 15px;
+
+}
+.panel-ops {
+    width: 70%;
+    font-size: 0.85rem;
+}
+.panel-deals{
+    font-size: 0.9rem;
+    font-weight: 700;
+}
+/* hero-secion */
+.hero-section{
+    background-image: url(hero_image.jpg);
+    height: 350px;
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+}
+.hero-msg{
+    background-color: white;
+    height: 40px;
+    width: 80%;
+    color: black;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.85rem;
+    /* bottom: 25px; */
+    margin-bottom: 25px;
+}
+.hero-msg a{
+    color: #007185;
+
+}
+/* shop section */
+
+.shop-section{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+    background-color: #e2e7e6;
+
+}
+.box{
+    /* border: 2px solid black; */
+    height: 400px;
+    width: 23%;
+    background-color: white;
+    padding: 20px 0px 15px;
+    margin-top: 15px;
+    
+}
+
+.box-img {
+    height: 300px;
+    margin-top: 1rem;
+    margin-bottom: 1rem;
+    background-size: cover;   /* shows the full image*/
+    
+   
+    }
+.box-content{
+    margin-left: 1rem;
+    margin-right: 1rem;
+
+}
+.box-content p{
+    color: #007185;
+}
+/* footer-section */
+
+footer{
+    margin-top: 15px;
+}
+.foot-panel-1{
+    background-color: #374758;
+    color: white;
+    height: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.85rem;
+}
+.foot-panel-2{
+    background-color: #222f3d;
+    color: white;
+    height: 300px;
+    display: flex;
+    justify-content: space-evenly;
+}
+ul{
+    margin-top: 20px;
+}
+ul a{
+    display: block;
+    font-size: 0.85rem;
+    margin-top: 10px;
+    color: #dddddd;
+}
+.foot-panel-3{
+    background-color: #222f3d;
+    color: white;
+    border-top: 2px solid white;
+    height: 70px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.logo{
+    background-image: url(amazon_logo.png);
+    background-size: cover;
+    height: 50px;
+    width: 100px;
+}
+
+/*foot  panel 4 */
+.foot-panel-4{
+    background-color: #0f1111;
+    color: white;
+    /* display: flex;
+    justify-content: center;
+    align-items: center; */
+    height: 80px;
+    font-size: 0.7rem;
+    text-align: center;
+
+}
+.pages{
+    font-size: 0.7rem;
+   
+}
+.copyright{
+    padding-top: 5px;
+
+}
+
+/* page-1 deals.html */
+.page-section {
+    padding: 40px;
+    background: #f3f3f3;
+    min-height: 80vh;
+  }
+  
+  .page-section h1 {
+    font-size: 2rem;
+    margin-bottom: 20px;
+    color: #0f1111;
+  }
+  
+  .page-section p {
+    font-size: 1rem;
+    margin-bottom: 30px;
+  }
+  
+  .deal-grid {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+  }
+  
+  .deal-box {
+    background: white;
+    border: 1px solid #ddd;
+    padding: 15px;
+    flex: 1 1 200px;
+    text-align: center;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  }
+  
+  .deal-box img {
+    max-width: 100%;
+    height: 200px;
+    object-fit: cover;
+    margin-bottom: 10px;
+  }
+  /* page-2 customer.html */
+ /* Hero Banner */
+.hero-banner {
+    background: url('hero_image.jpg') center/cover no-repeat;
+    color: white;
+    text-align: center;
+    padding: 80px 20px;
+    border-radius: 0 0 15px 15px;
+  }
+  .hero-banner h1 {
+    font-size: 2.8rem;
+    margin-bottom: 10px;
+  }
+  .hero-banner p {
+    font-size: 1.2rem;
+    opacity: 0.95;
+  }
+  
+  /* Page Section */
+  .page-section {
+    padding: 50px 40px;
+    background: #ffffff; /* clean white like Amazon */
+    min-height: 80vh;
+  }
+  .page-section h2 {
+    text-align: center;
+    margin-bottom: 30px;
+    font-size: 2rem;
+    color: #0f1111; /* Amazon dark text */
+  }
+  
+  /* FAQ Grid */
+  .faq-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 20px;
+  }
+  .faq {
+    background: #fff;
+    padding: 25px;
+    border-radius: 10px;
+    border: 1px solid #ddd; /* subtle border like Amazon boxes */
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+  }
+  .faq:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 15px rgba(0,0,0,0.15);
+  }
+  .faq h3 {
+    margin-bottom: 10px;
+    color: #007185; /* Amazon teal/blue accent */
+  }
+  .faq p {
+    color: #333;
+    font-size: 0.95rem;
+    line-height: 1.5;
+  }
+  
+  /* Contact Box */
+  .contact-box {
+    margin-top: 50px;
+    background: #0f1111; /* Amazon dark navbar color */
+    color: white;
+    text-align: center;
+    padding: 40px;
+    border-radius: 10px;
+  }
+  .contact-box h3 {
+    margin-bottom: 10px;
+    font-size: 1.5rem;
+  }
+  .contact-box p {
+    margin-bottom: 20px;
+    font-size: 1rem;
+  }
+  .contact-btn {
+    background: #febd68; /* Amazon yellow button */
+    color: #0f1111;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 6px;
+    font-weight: bold;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background 0.2s ease;
+  }
+  .contact-btn:hover {
+    background: #f3a847; /* darker yellow hover */
+  }
+  
+  /* Footer */
+  footer {
+    background: #131a22;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    font-size: 14px;
+    margin-top: 40px;
+  }
+  footer a {
+    color: #febd68; /* Amazon yellow */
+    text-decoration: none;
+    margin: 0 8px;
+  }
+  footer a:hover {
+    text-decoration: underline;
+  }
+  
+  /* page-3 registry */
+  body {
+    background-color: #f3f3f3;
+    font-family: Arial, sans-serif;
+  }
+
+  .page-section {
+    padding: 50px 20px;
+    background: #f3f3f3;
+    min-height: 80vh;
+    text-align: center;
+  }
+
+  .page-section h1 {
+    font-size: 2rem;
+    margin-bottom: 10px;
+    color: #111;
+  }
+
+  .page-section p {
+    color: #444;
+    font-size: 1.1rem;
+    margin-bottom: 30px;
+  }
+
+  /* Registry grid */
+  .registry-container {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+  }
+
+  .registry-box {
+    background: #fff;
+    padding: 20px;
+    width: 300px;
+    border-radius: 10px;
+    text-align: center;
+    transition: all 0.3s ease;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  }
+
+  .registry-box:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+  }
+
+  .registry-box img {
+    width: 100%;
+    max-width: 220px;
+    margin-bottom: 15px;
+    border-radius: 8px;
+  }
+
+  .registry-box h3 {
+    color: #0f1111;
+    margin-bottom: 10px;
+  }
+
+  .registry-box p {
+    font-size: 0.95rem;
+    color: #555;
+  }
+
+  /* Footer adjustments */
+  footer {
+    margin-top: 30px;
+  }
+
+  .foot-panel-1 {
+    background: #37475a;
+    color: white;
+    padding: 15px;
+    text-align: center;
+    cursor: pointer;
+  }
+
+  .foot-panel-1:hover {
+    background: #485769;
+  }
+
+  .foot-panel-3 {
+    background: #222f3d;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+  }
+
+  .foot-panel-4 {
+    background: #131a22;
+    color: #ddd;
+    padding: 15px;
+    text-align: center;
+    font-size: 0.9rem;
+  }
+
+  .foot-panel-4 a {
+    color: #ddd;
+    margin: 0 5px;
+    text-decoration: none;
+  }
+
+  .foot-panel-4 a:hover {
+    text-decoration: underline;
+  }
+  /* page-4 giftcards */
+  body {
+    background-color: #f3f3f3;
+    font-family: Arial, sans-serif;
+  }
+
+  .page-section { 
+    padding: 50px 20px; 
+    background: #f3f3f3; 
+    min-height: 80vh; 
+    text-align: center;
+  }
+
+  .page-section h1 {
+    font-size: 2rem;
+    color: #111;
+    margin-bottom: 10px;
+  }
+
+  .page-section p {
+    font-size: 1.1rem;
+    color: #444;
+    margin-bottom: 40px;
+  }
+
+  /* Grid */
+  .cards-grid { 
+    display: flex; 
+    gap: 25px; 
+    flex-wrap: wrap; 
+    justify-content: center; 
+  }
+
+  .card-box { 
+    background: #fff; 
+    padding: 20px; 
+    border-radius: 10px;
+    box-shadow: 0 3px 6px rgba(0,0,0,0.1); 
+    transition: all 0.3s ease;
+    width: 280px;
+    text-align: center;
+  }
+
+  .card-box:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+  }
+
+  .card-box img {
+    width: 100%; 
+    border-radius: 8px; 
+    margin-bottom: 15px;
+  }
+
+  .card-box h3 {
+    font-size: 1.2rem;
+    color: #0f1111;
+    margin-bottom: 8px;
+  }
+
+  .card-box p {
+    font-size: 0.95rem;
+    color: #555;
+    margin-bottom: 15px;
+  }
+
+  .btn {
+    display: inline-block;
+    padding: 10px 15px;
+    background: #febd69;
+    border: none;
+    border-radius: 5px;
+    font-size: 0.9rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.3s ease;
+  }
+
+  .btn:hover {
+    background: #f90;
+  }
+
+  /* Footer styling */
+  .foot-panel-1 {
+    background: #37475a;
+    color: white;
+    padding: 15px;
+    text-align: center;
+    cursor: pointer;
+  }
+
+  .foot-panel-1:hover {
+    background: #485769;
+  }
+
+  .foot-panel-3 {
+    background: #222f3d;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+  }
+
+  .foot-panel-4 {
+    background: #131a22;
+    color: #ddd;
+    padding: 15px;
+    text-align: center;
+    font-size: 0.9rem;
+  }
+
+  .foot-panel-4 a {
+    color: #ddd;
+    margin: 0 5px;
+    text-decoration: none;
+  }
+
+  .foot-panel-4 a:hover {
+    text-decoration: underline;
+  }
+  /* page-5 sell.html */
+  body {
+    background-color: #f3f3f3;
+    font-family: Arial, sans-serif;
+  }
+
+  /* Page Section */
+  .page-section { 
+    padding: 50px 20px; 
+    background: #f3f3f3; 
+    min-height: 80vh;
+    text-align: center;
+  }
+
+  .page-section h1 {
+    font-size: 2rem;
+    margin-bottom: 10px;
+    color: #111;
+  }
+
+  .page-section p {
+    font-size: 1.1rem;
+    margin-bottom: 40px;
+    color: #444;
+  }
+
+  /* Boxes */
+  .sell-box { 
+    background: #fff; 
+    padding: 25px; 
+    margin: 15px auto; 
+    border-radius: 10px; 
+    box-shadow: 0 3px 6px rgba(0,0,0,0.1); 
+    max-width: 700px;
+    text-align: left;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+  }
+
+  .sell-box:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+  }
+
+  .sell-box h3 {
+    color: #0f1111;
+    margin-bottom: 10px;
+  }
+
+  .sell-box p {
+    color: #555;
+    font-size: 1rem;
+    line-height: 1.5;
+  }
+
+  /* Call-to-Action Button */
+  .cta-btn {
+    margin-top: 30px;
+    padding: 12px 20px;
+    background: #febd69;
+    border: none;
+    border-radius: 6px;
+    font-weight: bold;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background 0.3s ease;
+  }
+
+  .cta-btn:hover {
+    background: #f90;
+  }
+
+  /* Footer Styling */
+  .foot-panel-1 {
+    background: #37475a;
+    color: white;
+    padding: 15px;
+    text-align: center;
+    cursor: pointer;
+  }
+
+  .foot-panel-1:hover {
+    background: #485769;
+  }
+
+  .foot-panel-3 {
+    background: #222f3d;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+  }
+
+  .foot-panel-4 {
+    background: #131a22;
+    color: #ddd;
+    padding: 15px;
+    text-align: center;
+    font-size: 0.9rem;
+  }
+
+  .foot-panel-4 a {
+    color: #ddd;
+    margin: 0 5px;
+    text-decoration: none;
+  }
+
+  .foot-panel-4 a:hover {
+    text-decoration: underline;
+  }
